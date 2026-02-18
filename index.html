@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="YouTalk - блог о развитии эмоционального интеллекта, коммуникации и саморазвитии">
+  <title>YouTalk - Блог</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__container">
+      <!-- Logo -->
+      <a href="index.html" class="header__logo" aria-label="YouTalk - на главную">
+        <img
+          src="assets/icons/logo.svg"
+          alt="YouTalk логотип"
+          class="header__logo-img"
+        >
+      </a>
+
+      <!-- Navigation -->
+      <nav class="header__nav" aria-label="Основная навигация">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">О нас</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="index.html" class="header__nav-link header__nav-link--active">Главная</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">Для бизнеса</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">Технологии</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">Клиенты</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">Методология</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#" class="header__nav-link">FAQ</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="header__cta">
+        <button class="btn btn--light">Подобрать психолога</button>
+      </div>
+
+      <!-- Burger Menu Button -->
+      <button class="header__burger" aria-label="Открыть меню" aria-expanded="false">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main">
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+      <div class="container">
+        <ul class="breadcrumbs__list">
+          <li class="breadcrumbs__item">
+            <a href="index.html" class="breadcrumbs__link">Главная</a>
+          </li>
+          <li class="breadcrumbs__item">
+            <span class="breadcrumbs__separator" aria-hidden="true"></span>
+          </li>
+          <li class="breadcrumbs__item">
+            <span class="breadcrumbs__current" aria-current="page">Блог</span>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="blog">
+      <div class="container">
+        <!-- Blog Header -->
+        <div class="blog__header">
+          <h1 class="blog__title">Блог</h1>
+        </div>
+
+        <!-- Tags Filter -->
+        <div class="blog__tags" role="group" aria-label="Фильтр по категориям">
+          <button class="tag tag--active">☺️ Все</button>
+          <button class="tag">Эмоциональный интеллект и коммуникация</button>
+          <button class="tag">Мотивация и развитие</button>
+          <button class="tag">Карьера</button>
+          <button class="tag">Личные истории</button>
+        </div>
+
+        <!-- Articles Grid -->
+        <div class="blog__grid">
+          <!-- Article Card 1 -->
+          <article class="article-card">
+            <div class="article-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=600&h=400&fit=crop"
+                alt="Эмоциональное выгорание"
+                class="article-card__image"
+              >
+              <div class="article-card__categories">
+                <span class="article-card__category">Саморазвитие</span>
+              </div>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a href="article.html" class="article-card__link">
+                  Эмоциональное выгорание: создаем и соблюдаем, границы в работе с клиентами
+                </a>
+              </h2>
+              <p class="article-card__description">
+                Эмоциональное выгорание — частая проблема специалистов помогающих профессий. Узнайте, как установить здоровые границы в работе.
+              </p>
+              <div class="article-card__footer">
+                <time class="article-card__date" datetime="2024-01-15">15 января 2024</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 2 -->
+          <article class="article-card">
+            <div class="article-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=400&fit=crop"
+                alt="Стресс и управление стрессом"
+                class="article-card__image"
+              >
+              <div class="article-card__categories">
+                <span class="article-card__category">Коммуникация</span>
+              </div>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a href="article.html" class="article-card__link">
+                  Как не уступать в стрессе и управлять своими страхами
+                </a>
+              </h2>
+              <p class="article-card__description">
+                Стресс может парализовать или мотивировать. Научитесь управлять своими страхами и использовать стресс как ресурс для развития.
+              </p>
+              <div class="article-card__footer">
+                <time class="article-card__date" datetime="2024-01-12">12 января 2024</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 3 -->
+          <article class="article-card">
+            <div class="article-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=600&h=400&fit=crop"
+                alt="Эмоциональное выгорание: что это и как с ним бороться"
+                class="article-card__image"
+              >
+              <div class="article-card__categories">
+                <span class="article-card__category">Саморазвитие</span>
+              </div>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a href="article.html" class="article-card__link">
+                  Эмоциональное выгорание: создаем и соблюдаем, границы в работе
+                </a>
+              </h2>
+              <p class="article-card__description">
+                Подробное руководство по профилактике выгорания. Инструменты, практики и рекомендации для специалистов.
+              </p>
+              <div class="article-card__footer">
+                <time class="article-card__date" datetime="2024-01-10">10 января 2024</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 4 -->
+          <article class="article-card">
+            <div class="article-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=600&h=400&fit=crop"
+                alt="Как не уступать в стрессе"
+                class="article-card__image"
+              >
+              <div class="article-card__categories">
+                <span class="article-card__category">Личные истории</span>
+              </div>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a href="article.html" class="article-card__link">
+                  Как не уступать в стрессе и управлять своими страхами
+                </a>
+              </h2>
+              <p class="article-card__description">
+                Практические техники работы со стрессом в повседневной жизни. Учимся не поддаваться панике.
+              </p>
+              <div class="article-card__footer">
+                <time class="article-card__date" datetime="2024-01-08">8 января 2024</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 5 -->
+          <article class="article-card">
+            <div class="article-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&h=400&fit=crop"
+                alt="Как управлять своими эмоциями"
+                class="article-card__image"
+              >
+              <div class="article-card__categories">
+                <span class="article-card__category">Коммуникация</span>
+              </div>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a href="article.html" class="article-card__link">
+                  Как управлять своими эмоциями в сложных ситуациях
+                </a>
+              </h2>
+              <p class="article-card__description">
+                Эмоциональный интеллект — ключ к успешной коммуникации. Разбираемся, как развить этот навык.
+              </p>
+              <div class="article-card__footer">
+                <time class="article-card__date" datetime="2024-01-05">5 января 2024</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 6 -->
+          <article class="article-card">
+            <div class="article-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&h=400&fit=crop"
+                alt="Как справиться с прокрастинацией"
+                class="article-card__image"
+              >
+              <div class="article-card__categories">
+                <span class="article-card__category">Мотивация</span>
+              </div>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a href="article.html" class="article-card__link">
+                  Как управлять прокрастинацией и достигать целей
+                </a>
+              </h2>
+              <p class="article-card__description">
+                Прокрастинация мешает достигать целей. Узнайте проверенные методы борьбы с откладыванием дел на потом.
+              </p>
+              <div class="article-card__footer">
+                <time class="article-card__date" datetime="2024-01-03">3 января 2024</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 7 -->
+          <article class="article-card">
+            <div class="article-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&h=400&fit=crop"
+                alt="Как развивать эмпатию"
+                class="article-card__image"
+              >
+              <div class="article-card__categories">
+                <span class="article-card__category">Коммуникация</span>
+              </div>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a href="article.html" class="article-card__link">
+                  Развитие эмпатии: как лучше понимать других людей
+                </a>
+              </h2>
+              <p class="article-card__description">
+                Эмпатия — основа гармоничных отношений. Практические упражнения для развития способности понимать других.
+              </p>
+              <div class="article-card__footer">
+                <time class="article-card__date" datetime="2024-01-01">1 января 2024</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 8 -->
+          <article class="article-card">
+            <div class="article-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1552581234-26160f608093?w=600&h=400&fit=crop"
+                alt="Карьерный рост"
+                class="article-card__image"
+              >
+              <div class="article-card__categories">
+                <span class="article-card__category">Карьера</span>
+              </div>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a href="article.html" class="article-card__link">
+                  Карьерный рост: как планировать и достигать целей
+                </a>
+              </h2>
+              <p class="article-card__description">
+                Стратегии планирования карьеры и достижения профессиональных целей. Советы от практиков.
+              </p>
+              <div class="article-card__footer">
+                <time class="article-card__date" datetime="2023-12-28">28 декабря 2023</time>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article Card 9 -->
+          <article class="article-card">
+            <div class="article-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?w=600&h=400&fit=crop"
+                alt="Личная история преодоления"
+                class="article-card__image"
+              >
+              <div class="article-card__categories">
+                <span class="article-card__category">Личные истории</span>
+              </div>
+            </div>
+            <div class="article-card__content">
+              <h2 class="article-card__title">
+                <a href="article.html" class="article-card__link">
+                  Моя история: как я преодолел кризис и нашел себя
+                </a>
+              </h2>
+              <p class="article-card__description">
+                Личная история о преодолении трудностей и поиске своего пути. Вдохновляющий опыт изменений.
+              </p>
+              <div class="article-card__footer">
+                <time class="article-card__date" datetime="2023-12-25">25 декабря 2023</time>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="blog__load-more">
+          <button class="btn btn--primary">Ещё</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Footer Main -->
+      <div class="footer__main">
+        <!-- Footer Left - Navigation (2 columns) -->
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <div class="footer__nav-column">
+            <a href="#" class="footer__nav-link">О нас</a>
+            <a href="#" class="footer__nav-link">Тарифы</a>
+            <a href="#" class="footer__nav-link">Для бизнеса</a>
+            <a href="#" class="footer__nav-link">Психологам</a>
+            <a href="#" class="footer__nav-link">FAQ</a>
+          </div>
+          <div class="footer__nav-column">
+            <a href="#" class="footer__nav-link">Блог</a>
+            <a href="#" class="footer__nav-link">Вебинары</a>
+            <a href="#" class="footer__nav-link">Подскаст</a>
+            <a href="#" class="footer__nav-link">Сертификат</a>
+            <a href="#" class="footer__nav-link">Контакты</a>
+          </div>
+        </nav>
+
+        <!-- Footer Center - Newsletter -->
+        <div class="footer__center">
+          <h3 class="footer__newsletter-title">
+            Одно письмо в неделю со свежими новостями и акциями
+          </h3>
+          <form class="footer__newsletter-form" aria-label="Форма подписки на новости">
+            <input
+              type="email"
+              class="footer__newsletter-input"
+              placeholder="Ваш e-mail"
+              aria-label="Введите ваш email"
+              required
+            >
+            <button type="submit" class="footer__newsletter-button" aria-label="Подписаться">
+              ▶
+            </button>
+          </form>
+          <p class="footer__newsletter-disclaimer">
+            Подписываясь, я соглашаюсь на обработку персональных данных в соответствии с ФЗ РФ № 152-ФЗ «О персональных данных», а также с Политикой конфиденциальности
+          </p>
+        </div>
+
+        <!-- Footer Right - Badge and Social -->
+        <div class="footer__right">
+          <img
+            src="assets/icons/Frame_1.svg"
+            alt="SK YouTalk"
+            class="footer__logo"
+          >
+          <ul class="footer__social-list" aria-label="Социальные сети">
+            <li>
+              <a href="#" class="footer__social-link" aria-label="VK">
+                <svg class="footer__social-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm6.066 13.414c.698.675 1.438 1.318 2.05 2.072.267.329.518.672.708 1.065.269.558.025 1.171-.448 1.205l-2.948.003c-.762.063-1.363-.238-1.863-.738-.406-.406-.785-.826-1.177-1.239-.169-.177-.344-.338-.553-.459-.395-.229-.74-.149-.963.262-.228.417-.279.88-.303 1.345-.031.629-.243.792-.878.821-1.358.062-2.648-.144-3.843-.863-1.063-.639-1.884-1.513-2.604-2.508-1.403-1.943-2.478-4.084-3.447-6.285-.202-.459-.055-.704.448-.714.842-.017 1.683-.016 2.525-.001.341.006.569.189.704.508.421 1.003.924 1.964 1.536 2.851.16.232.323.463.548.637.253.196.446.134.568-.148.079-.184.116-.379.137-.574.068-.658.077-1.316.012-1.973-.044-.429-.259-.708-.688-.794-.219-.044-.187-.13-.081-.262.173-.216.336-.35.661-.35h2.436c.383.076.469.25.521.636l.002 2.715c-.005.153.076.609.351.711.221.076.368-.111.501-.245.599-.604 1.026-1.32 1.411-2.062.171-.328.317-.669.46-1.01.106-.253.271-.379.564-.372l3.107.004c.093 0 .186.001.276.021.447.096.57.338.428.769-.23.693-.669 1.273-1.108 1.849-.462.605-.953 1.186-1.407 1.799-.424.57-.394.855.127 1.354z"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer__social-link" aria-label="Telegram">
+                <svg class="footer__social-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161l-1.84 8.673c-.138.633-.499.784-.998.489l-2.755-2.03-1.33 1.281c-.147.147-.271.271-.554.271l.197-2.801 5.099-4.609c.221-.197-.048-.308-.343-.111l-6.3 3.97-2.715-.849c-.59-.185-.602-.59.125-.874l10.616-4.094c.492-.185.921.111.762.874z"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer__social-link" aria-label="Twitter">
+                <svg class="footer__social-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer__social-link" aria-label="Карта">
+                <svg class="footer__social-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5zm0 18l-8-8 1.41-1.41L12 17.17l6.59-6.58L20 12l-8 8z"/>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer__bottom">
+        <p class="footer__copyright">©Youtalk, 2018 - 2022</p>
+        <a href="#" class="footer__bottom-link">Юридические документы</a>
+        <a href="#" class="footer__bottom-link">Способы оплаты</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
