@@ -164,44 +164,6 @@ YouTalk/
 4. **Плавная прокрутка**
    - Smooth scroll для якорных ссылок
 
-## Запуск проекта
-
-### Локальный запуск
-
-Проект не требует сборки или зависимостей. Просто откройте `index.html` в браузере.
-
-**Способ 1: Прямое открытие**
-```bash
-# macOS
-open index.html
-
-# Windows
-start index.html
-
-# Linux
-xdg-open index.html
-```
-
-**Способ 2: Локальный сервер (рекомендуется)**
-
-Python 3:
-```bash
-python -m http.server 8000
-# Откройте http://localhost:8000
-```
-
-Node.js (с установленным http-server):
-```bash
-npx http-server -p 8000
-# Откройте http://localhost:8000
-```
-
-VS Code Live Server:
-```
-Установите расширение "Live Server"
-Правый клик на index.html → "Open with Live Server"
-```
-
 ## Интерактивные элементы
 
 ### Hover эффекты
@@ -231,13 +193,6 @@ VS Code Live Server:
 - Safari (последние 2 версии)
 - Mobile Safari (iOS 13+)
 - Chrome Mobile (Android 9+)
-
-## Примечания
-
-- Все изображения взяты из оригинального репозитория макета
-- Текстовый контент — placeholder для демонстрации верстки
-- JavaScript минимален и не требует внешних зависимостей
-- Проект оптимизирован для производительности и доступности
 
 ## Лицензия
 
